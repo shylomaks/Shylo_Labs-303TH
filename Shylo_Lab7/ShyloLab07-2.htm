@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Усі елементи форми</title>
+</head>
+<body bgcolor="#F8F9FA">
+<h2>Завдання 2. Форма з усіма елементами: реєстрація на студентську олімпіаду з веб-програмування</h2>
+<form action="thanks.htm" method="post" enctype="multipart/form-data">
+<p>Прізвище та ім’я (text): <input type="text" name="fio" value="Шило Максим" size="30" maxlength="50"></p>
+<p>Пароль для особистого кабінету (password): <input type="password" name="pass" size="12" maxlength="16"></p>
+<p>Курс (radio): <input type="radio" name="kurs" value="2">2 <input type="radio" name="kurs" value="3" checked>3 <input type="radio" name="kurs" value="4">4</p>
+<p>Мови, якими володієте (checkbox):<br>
+<input type="checkbox" name="skill" value="html" checked>HTML <input type="checkbox" name="skill" value="css" checked>CSS <input type="checkbox" name="skill" value="js">JavaScript <input type="checkbox" name="skill" value="py">Python</p>
+<p>Секція (select): <select name="section"><option value="front">Front-end</option><option value="back">Back-end</option><option value="design">Веб-дизайн</option></select></p>
+<p>Технології, які хочете обговорити (select multiple):<br>
+<select name="tech" size="4" multiple><option>React</option><option>Node.js</option><option>Bootstrap</option><option>Gulp</option><option>Git</option></select></p>
+<p>Ваша адреса (textarea):<br><textarea name="address" rows="3" cols="40" wrap="virtual">м. Полтава, </textarea></p>
+<p>Резюме (file): <input type="file" name="cv" size="50" accept=".pdf,.doc,.docx"></p>
+<input type="hidden" name="group" value="303-TN">
+<p><input type="button" value="Показати сьогоднішнє число" onclick="alert(Date());">
+<input type="reset" value="Скасувати введення"> <input type="submit" value="Відправити дані"></p>
+</form>
+</body>
+</html>

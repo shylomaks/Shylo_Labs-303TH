@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ЛЗ 1.14 – Завдання 1 – Шило Максим</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<style>
+  html, body { height: 100%; }
+  .page { min-height: 100vh; }
+  .page > .row { flex: 1; }
+  .cell { border: 1px solid #d3d3d3; display: flex; align-items: center; justify-content: center; font-size: 13px; min-height: 60px; }
+  /* ≥1200px */
+  .h-left { background: #f6d896; } .h-right { color: #e00000; font-weight: bold; }
+  .f-left { color: #0000cc; font-weight: bold; } .f-right { background: #f6d896; }
+  /* 992–1199px */
+  @media (min-width: 992px) and (max-width: 1199.98px) {
+    .h-left, .f-right { background: #fff; }
+    .h-right, .content, .f-left { background: #ffc0cb; color: #333; font-weight: normal; }
+  }
+  /* 768–991px */
+  @media (min-width: 768px) and (max-width: 991.98px) {
+    .h-left, .f-right { background: #fff; } .h-right { color: #000; font-size: 18px; font-weight: normal; } .f-left { color: #000; font-weight: normal; }
+    .m-left, .m-right { background: #f0b0f5; } .content { font-size: 18px; }
+  }
+  /* ≤767px */
+  @media (max-width: 767.98px) {
+    .h-left, .f-right { background: #fff; } .cell { color: #008000 !important; font-weight: normal !important; min-height: 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="container-fluid page d-flex flex-column">
+  <div class="row">
+    <div class="cell h-left col-12 col-md-6 col-lg-4 col-xl-8">Левая часть шапки</div>
+    <div class="cell h-right col-12 col-md-6 col-lg-8 col-xl-4">Правая часть шапки</div>
+  </div>
+  <div class="row flex-grow-1">
+    <div class="cell m-left col-12 col-md-12 col-lg-2 col-xl-2 order-md-1 order-lg-1">Левое меню</div>
+    <div class="cell content col-12 col-md-12 col-lg-8 col-xl-8 order-md-2 order-lg-2">Контент</div>
+    <div class="cell m-right col-12 col-md-12 col-lg-2 col-xl-2 order-md-3 order-lg-3">Правое меню</div>
+  </div>
+  <div class="row">
+    <div class="cell f-left col-12 col-md-6 col-lg-8 col-xl-3">Левая часть подвала</div>
+    <div class="cell f-right col-12 col-md-6 col-lg-4 col-xl-9">Правая часть подвала</div>
+  </div>
+</div>
+</body>
+</html>

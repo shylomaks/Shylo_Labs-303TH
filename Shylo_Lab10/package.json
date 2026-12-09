@@ -1,0 +1,10 @@
+{
+  "name": "shylo-lab-1-10",
+  "version": "1.0.0",
+  "description": "ЛЗ 1.10: адаптивна розмітка float / flexbox / grid + Express-сервер",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "author": "Шило Максим",
+  "license": "MIT",
+  "dependencies": { "express": "^4.19.2" }
+}

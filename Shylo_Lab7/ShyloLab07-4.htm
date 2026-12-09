@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Замовлення товару</title>
+</head>
+<body bgcolor="#FFFDF5">
+<h2>Завдання 4. Форма замовлення товару в інтернет-магазині комп’ютерної техніки</h2>
+<form action="thanks.htm" method="post">
+<p>Номер банківського рахунку (IBAN):<br><input type="text" name="iban" size="34" maxlength="29" placeholder="UA00 0000 0000 0000 0000 0000 0000 0"></p>
+<p>Особистий номер користувача:<br><input type="text" name="userid" size="12" maxlength="10"></p>
+<p>Оберіть товари (утримуйте Ctrl, щоб вибрати декілька):<br>
+<select name="goods" size="6" multiple>
+<option value="mouse">Миша Logitech G102 – 899 грн</option>
+<option value="kb">Клавіатура механічна – 2 199 грн</option>
+<option value="ssd">SSD 1 ТБ – 2 650 грн</option>
+<option value="ram">ОЗП 16 ГБ DDR4 – 1 450 грн</option>
+<option value="mon">Монітор 24" – 5 999 грн</option>
+<option value="hs">Навушники з мікрофоном – 1 299 грн</option>
+</select></p>
+<p>Коментар до замовлення:<br><textarea name="comment" rows="4" cols="50"></textarea></p>
+<p>Вид оплати:<br>
+<input type="radio" name="pay" value="cash" checked>Готівковий розрахунок<br>
+<input type="radio" name="pay" value="noncash">Безготівковий розрахунок</p>
+<p>Додаткова інформація у відповіді:<br>
+<input type="checkbox" name="info_balance" value="yes">Дані про залишки на рахунку<br>
+<input type="checkbox" name="info_payments" value="yes">Список останніх виплат по рахунку</p>
+<p><input type="submit" value="Оформити замовлення"> <input type="reset" value="Очистити"></p>
+</form>
+</body>
+</html>

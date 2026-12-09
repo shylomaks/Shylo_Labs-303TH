@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Завдання 1. Форма</title>
+</head>
+<body>
+<h2>Завдання 1. Створення форми з різними елементами</h2>
+<form action="thanks.htm" method="get" target="_blank">
+<pre>Ваше ім’я: <input type="text" name="name" maxlength="40" size="40" value=""></pre>
+Ваша стать: <input type="radio" name="pol" value="male" checked>Чоловіча
+<input type="radio" name="pol" value="female">Жіноча
+<p>На якому курсі Ви навчаєтесь?
+<select name="curs" size="1">
+<option value="1">Перший</option><option value="2">Другий</option><option value="3" selected>Третій</option><option value="4">Четвертий</option><option value="5">П’ятий</option>
+</select></p>
+<p>Які дисципліни ви вивчаєте на курсі?<br>
+<input type="checkbox" name="web" value="yes" checked>Веб-програмування<br>
+<input type="checkbox" name="db" value="yes">Бази даних<br>
+<input type="checkbox" name="ml" value="yes">Методи машинного навчання<br>
+<input type="checkbox" name="tpr" value="yes">Теорія прийняття рішень</p>
+<p>Напишіть декілька слів про себе:<br>
+<textarea name="about" rows="6" cols="60" wrap="off"></textarea></p>
+<p><input type="submit" value="Відіслати дані"> <input type="reset" value="Очистити форму"></p>
+</form>
+</body>
+</html>

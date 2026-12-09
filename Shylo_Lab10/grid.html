@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid layout – Шило Максим</title>
+<link rel="stylesheet" href="style-common.css">
+<style>
+ .wrapper { display: grid; grid-template-columns: 1fr 1fr 1.6fr 1fr; grid-template-rows: 2fr 1fr 2fr 1.2fr;
+   grid-template-areas: "h h h s" "a b c s" "d d c s" "f f f f"; }
+ .header{grid-area:h} .side{grid-area:s} .a{grid-area:a} .b{grid-area:b} .c{grid-area:c} .d{grid-area:d} .footer{grid-area:f}
+ @media (max-width: 1199.98px) { .box { font-size: 18px; } }
+ @media (max-width: 949.98px) { .wrapper { grid-template-columns: 1fr 1fr 1.4fr; grid-template-rows: 1.5fr 1fr 1.5fr 0.7fr 0.8fr; grid-template-areas: "h h h" "a b c" "d d c" "s s s" "f f f"; } }
+ @media (max-width: 749.98px) { .wrapper { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(6, 1fr); grid-template-areas: "h h" "a b" "d d" "c c" "s s" "f f"; } }
+ @media (max-width: 499.98px) { .wrapper { height: auto; grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: 80px; grid-template-areas: "h" "a" "b" "c" "d" "s" "f"; } .box{font-size:16px} }
+</style>
+</head>
+<body>
+<nav class="top"><a href="index.html">Головна</a><a href="float.html">Float</a><a href="flex.html">Flexbox</a><a href="grid.html">Grid</a></nav>
+<div class="wrapper">
+  <div class="box header">Header</div>
+  <div class="box side">Sidebar</div>
+  <div class="box a">A</div>
+  <div class="box b">B</div>
+  <div class="box c">C</div>
+  <div class="box d">D</div>
+  <div class="box footer">Footer</div>
+</div>
+</body>
+</html>

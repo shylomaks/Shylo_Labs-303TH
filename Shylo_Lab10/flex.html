@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox – Шило Максим</title>
+<link rel="stylesheet" href="style-common.css">
+<style>
+ .wrapper { display: flex; flex-direction: column; gap: 0; }
+ .upper { flex: 85; display: flex; }
+ .main { flex: 8; display: flex; flex-direction: column; }
+ .side { flex: 2; }
+ .header { flex: 32; }
+ .row { flex: 68; display: flex; }
+ .left { flex: 72; display: flex; flex-direction: column; }
+ .ab { flex: 40; display: flex; } .a, .b { flex: 1; }
+ .d { flex: 60; } .c { flex: 28; }
+ .footer { flex: 15; }
+ @media (max-width: 949.98px) { .upper { flex-direction: column; } .side { flex: 0 0 80px; } }
+ @media (max-width: 749.98px) { .row { flex-direction: column; } .c { flex: 0 0 100px; } }
+ @media (max-width: 499.98px) { .ab { flex-direction: column; } .wrapper { height: auto; min-height: 100vh; } .box { min-height: 70px; font-size: 16px; } }
+ @media (min-width: 1200px) { .box { font-size: 26px; } }
+</style>
+</head>
+<body>
+<nav class="top"><a href="index.html">Головна</a><a href="float.html">Float</a><a href="flex.html">Flexbox</a><a href="grid.html">Grid</a></nav>
+<div class="wrapper">
+  <div class="upper">
+    <div class="main">
+      <div class="box header">Header</div>
+      <div class="row">
+        <div class="left"><div class="ab"><div class="box a">A</div><div class="box b">B</div></div><div class="box d">D</div></div>
+        <div class="box c">C</div>
+      </div>
+    </div>
+    <div class="box side">Sidebar</div>
+  </div>
+  <div class="box footer">Footer</div>
+</div>
+</body>
+</html>

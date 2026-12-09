@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Float – Шило Максим</title>
+<link rel="stylesheet" href="style-common.css">
+<style>
+ .main { float: left; width: 80%; height: 85%; }
+ .side { float: right; width: 20%; height: 85%; }
+ .header { height: 32%; }
+ .row { height: 68%; }
+ .left { float: left; width: 72%; height: 100%; }
+ .a, .b { float: left; width: 50%; height: 40%; }
+ .d { clear: both; height: 60%; }
+ .c { float: left; width: 28%; height: 100%; }
+ .footer { clear: both; height: 15%; }
+ @media (max-width: 949.98px) { .main, .side { width: 100%; height: auto; float: none; } .header{height:120px} .row{height:auto;overflow:hidden} .side{height:80px} .left{width:65%;height:260px} .c{width:35%;height:260px} .footer{height:80px} }
+ @media (max-width: 749.98px) { .left, .c { width: 100%; float: none; } .c{height:100px} .left{height:auto;overflow:hidden} .a,.b{height:100px} .d{height:100px} }
+ @media (max-width: 499.98px) { .a, .b { width: 100%; float: none; } .box{font-size:16px} }
+ @media (min-width: 1200px) { .box { font-size: 26px; } }
+</style>
+</head>
+<body>
+<nav class="top"><a href="index.html">Головна</a><a href="float.html">Float</a><a href="flex.html">Flexbox</a><a href="grid.html">Grid</a></nav>
+<div class="wrapper">
+  <div class="main">
+    <div class="box header">Header</div>
+    <div class="row">
+      <div class="left"><div class="box a">A</div><div class="box b">B</div><div class="box d">D</div></div>
+      <div class="box c">C</div>
+    </div>
+  </div>
+  <div class="box side">Sidebar</div>
+  <div class="box footer">Footer</div>
+</div>
+</body>
+</html>
